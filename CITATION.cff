@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "DTC-IS Gaussian Random Field"
+abstract: >-
+  The gaussian_random_field module is a sub-component of the Digital Twin
+  Component for Ice Sheets (DTC-IS), an ESA-funded, EO-driven digital twin
+  project. It fits a Gaussian random field to spatially distributed
+  ice-sheet data, bringing variables of different resolution and sampling onto a
+  shared grid with an estimate of uncertainty.
+authors:
+  - given-names: Amber
+    family-names: Leeson
+    affiliation: Lancaster University
+    email: a.leeson@lancaster.ac.uk
+  - name: "DTC-IS consortium"
+    email: support@dtc-ice-sheets.org
+    website: "https://dtc-ice-sheets.org/"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/DTC-Ice-Sheets/gaussian_random_field"
+url: "https://dtc-ice-sheets.github.io/gaussian_random_field/"
+keywords:
+  - ice sheets
+  - digital twin
+  - Gaussian random field
+  - spatial statistics
+  - Greenland
+  - earth observation
